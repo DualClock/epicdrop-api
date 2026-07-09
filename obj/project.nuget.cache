@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ud2sX8SPxKo=",
+  "dgSpecHash": "VCIQ2eDzqY0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Nikita\\Desktop\\React\\my-mini-app\\epicdrop-api\\epicdrop-api.csproj",
+  "projectFilePath": "C:\\Users\\Nikita\\Desktop\\React\\epicdrop-api-repo\\epicdrop-api.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Nikita\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
     "C:\\Users\\Nikita\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
@@ -11,10 +11,10 @@
     {
       "code": "NU1903",
       "level": "Warning",
-      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "C:\\Users\\Nikita\\Desktop\\React\\my-mini-app\\epicdrop-api\\epicdrop-api.csproj",
+      "message": "У пакета \"Microsoft.OpenApi\" 2.0.0 есть известная уязвимость https://github.com/advisories/GHSA-v5pm-xwqc-g5wc (уровень серьезности: высокий уровень)",
+      "projectPath": "C:\\Users\\Nikita\\Desktop\\React\\epicdrop-api-repo\\epicdrop-api.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\Nikita\\Desktop\\React\\my-mini-app\\epicdrop-api\\epicdrop-api.csproj",
+      "filePath": "C:\\Users\\Nikita\\Desktop\\React\\epicdrop-api-repo\\epicdrop-api.csproj",
       "libraryId": "Microsoft.OpenApi",
       "targetGraphs": [
         "net10.0"

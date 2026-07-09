@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("epicdrop-api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+924524cffcf23b4892166f3c7aa3eb3b4b5ceb55")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a3f869eae75c5340aad0fe7f40e950fde51acd3")]
 [assembly: System.Reflection.AssemblyProductAttribute("epicdrop-api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("epicdrop-api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
